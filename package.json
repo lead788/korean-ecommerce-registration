@@ -1,6 +1,6 @@
 {
   "name": "korean-ecommerce-registration",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "쇼핑몰·온라인 판매자의 통신판매업 신고 여부를 확인하는 Node.js 라이브러리 | Check whether a Korean online seller has a mail-order (e-commerce) business registration.",
   "keywords": [
     "korean",
