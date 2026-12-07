@@ -1,0 +1,53 @@
+{
+  "name": "korean-ecommerce-registration",
+  "version": "1.0.0",
+  "description": "쇼핑몰·온라인 판매자의 통신판매업 신고 여부를 확인하는 Node.js 라이브러리 | Check whether a Korean online seller has a mail-order (e-commerce) business registration.",
+  "keywords": [
+    "korean",
+    "korea",
+    "ecommerce-registration",
+    "mail-order-business",
+    "online-seller",
+    "통신판매업",
+    "통신판매업신고",
+    "통신판매업조회",
+    "쇼핑몰사업자",
+    "판매자검증",
+    "입점심사",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/ecommerce_registration?utm_source=npm&utm_medium=lib&utm_campaign=korean-ecommerce-registration",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-ecommerce-registration.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-ecommerce-registration/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
